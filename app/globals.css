@@ -3,6 +3,11 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --navy: #172b3d;
+  --navy-dark: #102131;
+  --red: #e51d2a;
+  --red-dark: #c91622;
+  --cream: #f4f3f1;
 }
 
 @theme inline {
@@ -18,9 +23,16 @@
     --foreground: #ededed;
   }
 }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: var(--font-poppins), Arial, sans-serif;
+}
+
+::selection {
+  background: #e51d2a;
+  color: white;
 }
